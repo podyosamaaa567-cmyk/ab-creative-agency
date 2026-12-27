@@ -20,3 +20,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - 61D06B2B-6324-4429-AAB2-356A54060B79.jpeg
