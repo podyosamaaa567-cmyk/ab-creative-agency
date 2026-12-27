@@ -69,11 +69,11 @@ class HomePage extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               const SizedBox(height: 25),
-              const Icon(
-                Icons.auto_awesome,
-                size: 75,
-                color: Color(0xFF168BFF),
-              ),
+              Image.asset(
+  '61D06B2B-6324-4429-AAB2-356A54060B79.jpeg',
+  height: 120,
+  fit: BoxFit.contain,
+),
               const SizedBox(height: 18),
               const Text(
                 'AB CREATIVE AGENCY',
